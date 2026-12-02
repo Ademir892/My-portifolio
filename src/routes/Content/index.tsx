@@ -84,7 +84,7 @@ export default function Content() {
       </section>
 
       <section className="content__closing">
-        <p className="content__eyebrow">EM CONSTRUÇÃO</p>
+        <p className="content__eyebrow">PRÓXIMOS CONTEÚDOS</p>
 
         <h2>
           Novos materiais
@@ -92,8 +92,8 @@ export default function Content() {
         </h2>
 
         <p>
-          Os primeiros conteúdos estão sendo desenvolvidos com calma,
-          profundidade e aplicação prática.
+          Os três primeiros e-books já estão disponíveis. Novos materiais serão
+          adicionados ao catálogo conforme forem concluídos.
         </p>
       </section>
     </main>
