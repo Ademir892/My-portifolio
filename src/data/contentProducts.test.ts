@@ -67,4 +67,10 @@ describe("contentProducts", () => {
     expect(new Set(checkoutUrls).size).toBe(contentProducts.length);
   });
 
+  it("não deve publicar preços provisórios fora do checkout", () => {
+    contentProducts.forEach((product) => {
+      expect(product.price).toBeNull();
+    });
+  });
+
 });
