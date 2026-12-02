@@ -1,0 +1,342 @@
+.training-plan-detail {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 7rem;
+  color: var(--color-text-primary);
+}
+
+.training-plan-detail__breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+.training-plan-detail__breadcrumb a,
+.training-plan-detail__text-link {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.training-plan-detail__breadcrumb a:hover,
+.training-plan-detail__text-link:hover {
+  color: var(--color-text-primary);
+}
+
+.training-plan-detail__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.65fr);
+  align-items: end;
+  gap: 4rem;
+  padding: 7rem 0 8rem;
+}
+
+.training-plan-detail__hero-copy {
+  max-width: 760px;
+}
+
+.training-plan-detail__eyebrow {
+  margin: 0 0 1.5rem;
+  color: var(--color-text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+}
+
+.training-plan-detail__hero h1 {
+  margin: 0;
+  font-size: clamp(4rem, 10vw, 8rem);
+  line-height: 0.9;
+  letter-spacing: -0.075em;
+}
+
+.training-plan-detail__hero h1 span {
+  color: var(--color-text-muted);
+}
+
+.training-plan-detail__summary {
+  max-width: 680px;
+  margin: 2rem 0 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  line-height: 1.7;
+}
+
+.training-plan-detail__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 2.5rem;
+}
+
+.training-plan-detail__button {
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  color: var(--color-text-primary);
+  background: var(--color-surface);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.training-plan-detail__button:hover {
+  background: var(--color-background);
+  transform: translateY(-2px);
+}
+
+.training-plan-detail__duration {
+  padding: 2rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem;
+  background: var(--color-surface);
+}
+
+.training-plan-detail__duration-label {
+  color: var(--color-text-muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.training-plan-detail__duration strong {
+  display: block;
+  margin: 0.75rem 0;
+  font-size: 2.5rem;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.training-plan-detail__duration p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.training-plan-detail__duration-divider {
+  height: 1px;
+  margin: 1.5rem 0;
+  background: var(--color-border);
+}
+
+.training-plan-detail__section {
+  padding: 2rem 0 5rem;
+  margin-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.training-plan-detail__section-heading {
+  max-width: 760px;
+}
+
+.training-plan-detail__section-heading h2,
+.training-plan-detail__routine h2,
+.training-plan-detail__closing h2 {
+  margin: 0;
+  font-size: clamp(2.2rem, 5vw, 4.3rem);
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+
+.training-plan-detail__ideal {
+  max-width: 780px;
+  margin: 2.5rem 0 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  line-height: 1.8;
+}
+
+.training-plan-detail__features,
+.training-plan-detail__boundaries {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 900px;
+  margin: 3rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--color-border);
+}
+
+.training-plan-detail__features li,
+.training-plan-detail__boundaries li {
+  display: flex;
+  gap: 1rem;
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.training-plan-detail__features li span {
+  flex: 0 0 auto;
+  color: var(--color-text-primary);
+  font-weight: 700;
+}
+
+.training-plan-detail__routine {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+  gap: 4rem;
+  align-items: start;
+  padding: 3rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem;
+  background: var(--color-surface);
+}
+
+.training-plan-detail__routine > p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.training-plan-detail__section--boundaries {
+  margin-top: 6rem;
+}
+
+.training-plan-detail__closing {
+  margin-top: 5rem;
+  padding: 4rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem;
+  background: var(--color-surface);
+}
+
+.training-plan-detail__closing > p:not(.training-plan-detail__eyebrow) {
+  max-width: 700px;
+  margin: 1.5rem 0 2rem;
+  color: var(--color-text-secondary);
+  line-height: 1.75;
+}
+
+.training-plan-detail__other-plans {
+  margin-top: 6rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.training-plan-detail__other-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.training-plan-detail__other-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 90px;
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  color: var(--color-text-primary);
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.training-plan-detail__other-card:hover {
+  background: var(--color-surface);
+  transform: translateY(-2px);
+}
+
+.training-plan-detail__other-card > span:first-child {
+  color: var(--color-text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.training-plan-detail__other-card strong {
+  font-size: 1.25rem;
+}
+
+.training-plan-detail__other-arrow {
+  margin-left: auto;
+}
+
+.training-plan-detail__not-found {
+  display: flex;
+  min-height: 55vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.training-plan-detail__not-found h1 {
+  margin: 0 0 2rem;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+
+@media (max-width: 900px) {
+  .training-plan-detail__hero {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    padding: 5rem 0 6rem;
+  }
+
+  .training-plan-detail__duration {
+    max-width: 560px;
+  }
+
+  .training-plan-detail__routine {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .training-plan-detail {
+    width: min(100% - 2rem, 1120px);
+    padding: 1.5rem 0 5rem;
+  }
+
+  .training-plan-detail__hero {
+    padding: 4rem 0 5rem;
+  }
+
+  .training-plan-detail__hero h1 {
+    font-size: clamp(3.5rem, 16vw, 6rem);
+  }
+
+  .training-plan-detail__duration,
+  .training-plan-detail__routine,
+  .training-plan-detail__closing {
+    padding: 1.5rem;
+    border-radius: 1.2rem;
+  }
+
+  .training-plan-detail__section {
+    padding-bottom: 3.5rem;
+  }
+
+  .training-plan-detail__section-heading h2,
+  .training-plan-detail__routine h2,
+  .training-plan-detail__closing h2 {
+    font-size: clamp(2.2rem, 11vw, 3.5rem);
+  }
+
+  .training-plan-detail__other-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .training-plan-detail__actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
