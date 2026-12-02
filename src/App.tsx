@@ -9,6 +9,7 @@ import Projects from "./routes/Projects";
 import { TermsAnsPrivacy } from "./routes/Terms";
 import Consulting from "./routes/Consulting";
 import Training from "./routes/Training";
+import TrainingPlanDetail from "./routes/TrainingPlanDetail";
 import Systems from "./routes/Systems";
 
 export default function App() {
@@ -24,6 +25,7 @@ export default function App() {
           
           <Route path="/consultoria" element={<Consulting />} />
           <Route path="/consultoria/treinamento" element={<Training />} />
+          <Route path="/consultoria/treinamento/:planSlug" element={<TrainingPlanDetail />} />
           <Route path="/consultoria/sistemas" element={<Systems />} />
         </Route>
       </Routes>
