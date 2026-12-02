@@ -3,6 +3,8 @@ import { useForm, type SubmitHandler } from "react-hook-form";
 import { Link, useSearchParams } from "react-router-dom";
 import emailjs from "@emailjs/browser";
 
+import { trainingPlans } from "../../data/trainingPlans";
+
 import "./styles.css";
 
 type FormValues = {
@@ -33,48 +35,7 @@ const trainingGoals = [
   "Voltar a treinar",
 ];
 
-const trainingPlans = [
-  {
-    number: "01",
-    name: "Essencial",
-    description:
-      "Para quem busca um planejamento personalizado e consegue conduzir o processo com mais autonomia.",
-    features: [
-      "Avaliação inicial",
-      "Treinamento personalizado",
-      "Planejamento em PDF",
-      "Orientações para execução",
-      "Revisão periódica",
-    ],
-  },
-  {
-    number: "02",
-    name: "Evolução",
-    featured: true,
-    description:
-      "Para quem quer acompanhamento próximo, ajustes constantes e alguém acompanhando sua evolução.",
-    features: [
-      "Tudo do Essencial",
-      "Acompanhamento semanal",
-      "Ajustes do treinamento",
-      "Feedback via WhatsApp",
-      "Análise de vídeos",
-    ],
-  },
-  {
-    number: "03",
-    name: "Performance",
-    description:
-      "Para quem busca um acompanhamento mais próximo e uma estratégia ainda mais individualizada.",
-    features: [
-      "Tudo do Evolução",
-      "Análise detalhada dos movimentos",
-      "Ajustes mais frequentes",
-      "Videochamadas",
-      "Acompanhamento próximo",
-    ],
-  },
-];
+
 
 export default function Training() {
   const [formStatus, setFormStatus] = useState<FormStatus>("idle");
@@ -295,8 +256,8 @@ export default function Training() {
               <h3>Acompanhamos</h3>
 
               <p>
-                Conversamos semanalmente para entender o que está funcionando, o
-                que precisa mudar e como continuar evoluindo.
+                O acompanhamento acontece no formato definido pelo plano escolhido, com
+                espaço para compreender o que funciona e o que precisa ser ajustado.
               </p>
             </div>
           </article>
@@ -326,7 +287,7 @@ export default function Training() {
           {trainingPlans.map((plan) => (
             <article
               className={
-                plan.featured
+                plan.slug === "evolucao"
                   ? "training__plan training__plan--featured"
                   : "training__plan"
               }
@@ -335,15 +296,13 @@ export default function Training() {
               <div className="training__plan-header">
                 <div className="training__plan-number">{plan.number}</div>
 
-                {plan.featured && (
-                  <span className="training__plan-badge">Mais procurado</span>
-                )}
+
               </div>
 
               <div>
                 <h3>{plan.name}</h3>
 
-                <p className="training__plan-description">{plan.description}</p>
+                <p className="training__plan-description">{plan.summary}</p>
               </div>
 
               <ul className="training__plan-features">
@@ -356,7 +315,7 @@ export default function Training() {
               </ul>
 
               <Link
-                to={`?plano=${encodeURIComponent(plan.name)}#interesse`}
+                to={`/consultoria/treinamento/${plan.slug}`}
                 className="training__plan-action"
               >
                 Tenho interesse
