@@ -318,7 +318,7 @@ export default function TreinoFuncional() {
             href={product.checkoutUrl ?? "#"}
             className="functional-product__button"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
             {product.ctaLabel}
             <span aria-hidden="true">→</span>
