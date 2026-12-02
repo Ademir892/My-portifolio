@@ -305,7 +305,7 @@ export default function Postura() {
             href={product.checkoutUrl ?? "#"}
             className="posture-product__button"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
             {product.ctaLabel}
             <span aria-hidden="true">→</span>
