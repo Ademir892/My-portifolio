@@ -310,7 +310,7 @@ export default function TreinoFuncional() {
 
             <div>
               <span>Investimento</span>
-              <strong>{product.price ?? "A definir"}</strong>
+              <strong>{product.price ?? "Consulte o valor no checkout"}</strong>
             </div>
           </div>
 
