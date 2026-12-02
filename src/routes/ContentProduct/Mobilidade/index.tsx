@@ -319,7 +319,7 @@ export default function Mobilidade() {
             href={product.checkoutUrl ?? "#"}
             className="mobility-product__button"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
           >
             {product.ctaLabel}
             <span aria-hidden="true">→</span>
