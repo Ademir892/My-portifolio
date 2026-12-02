@@ -45,4 +45,26 @@ describe("contentProducts", () => {
       expect(product.format).toBe("E-book digital");
     });
   });
+  it("deve associar cada e-book ao checkout correto da Kiwify", () => {
+    const checkoutBySlug = Object.fromEntries(
+      contentProducts.map((product) => [product.slug, product.checkoutUrl]),
+    );
+
+    expect(checkoutBySlug).toEqual({
+      "postura-no-dia-a-dia": "https://pay.kiwify.com.br/Z0N5up6",
+      "mobilidade-para-a-vida-real": "https://pay.kiwify.com.br/arytuIh",
+      "treino-funcional": "https://pay.kiwify.com.br/pG3ULJZ",
+    });
+  });
+
+  it("deve possuir checkouts válidos e exclusivos para cada produto", () => {
+    const checkoutUrls = contentProducts.map((product) => product.checkoutUrl);
+
+    checkoutUrls.forEach((url) => {
+      expect(url).toMatch(/^https:\/\/pay\.kiwify\.com\.br\/[A-Za-z0-9]+$/);
+    });
+
+    expect(new Set(checkoutUrls).size).toBe(contentProducts.length);
+  });
+
 });
